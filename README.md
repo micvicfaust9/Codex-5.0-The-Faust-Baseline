@@ -1,3 +1,4 @@
+> **SUPERSEDED.** Codex 5.0 is no longer current. The current release is **Release 2.4, Level Ground Edition** — get it at [micvicfaust9/Faust-Baseline](https://github.com/micvicfaust9/Faust-Baseline). This repository is kept as a historical record. Note: three of the files listed below (`codex-5_0.json`, `codex-5_0.yaml`, `codex-5_0.jsonld`) were never uploaded here, and `llms.txt` is present as `llms-root.txt`.
 
 # The Faust Baseline™ — Codex 5.0
 
