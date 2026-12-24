@@ -1,4 +1,4 @@
-> **SUPERSEDED.** Codex 5.0 is no longer current. The current release is **Release 2.4, Level Ground Edition** — get it at [micvicfaust9/Faust-Baseline](https://github.com/micvicfaust9/Faust-Baseline). This repository is kept as a historical record. Note: three of the files listed below (`codex-5_0.json`, `codex-5_0.yaml`, `codex-5_0.jsonld`) were never uploaded here, and `llms.txt` is present as `llms-root.txt`.
+> **SUPERSEDED.** Codex 5.0 is no longer current. For the free personal edition, visit the [publisher’s download page](https://www.intelligent-people.org/free-file/). See [Faust-Baseline](https://github.com/micvicfaust9/Faust-Baseline) for the release guide and earlier files. This repository is kept as a historical record. Note: three of the files listed below (`codex-5_0.json`, `codex-5_0.yaml`, `codex-5_0.jsonld`) were never uploaded here, and `llms.txt` is present as `llms-root.txt`.
 
 # The Faust Baseline™ — Codex 5.0
 
@@ -13,10 +13,10 @@ The Faust Baseline LLC · Michael Faust · [https://intelligent-people.org](http
 
 | File | Purpose |
 |---|---|
-| [`codex-5_0.json`](codex-5_0.json) | Complete specification. Load this one. |
-| [`codex-5_0.yaml`](codex-5_0.yaml) | Identical content, YAML serialization. |
-| [`codex-5_0.jsonld`](codex-5_0.jsonld) | Schema.org DefinedTermSet, 31 terms. |
-| [`llms.txt`](llms.txt) | Machine-readable summary for AI crawlers. |
+| `codex-5_0.json` (absent) | Complete specification. |
+| `codex-5_0.yaml` (absent) | Identical content, YAML serialization. |
+| `codex-5_0.jsonld` (absent) | Schema.org DefinedTermSet, 31 terms. |
+| [`llms-root.txt`](llms-root.txt) | Machine-readable summary for AI crawlers. |
 | [`CODEX-5.0-RELEASE-NOTES.pdf`](CODEX-5.0-RELEASE-NOTES.pdf) | What changed, hashes, verification, and what is still undone. |
 
 ## Derived counts
@@ -112,7 +112,7 @@ Listed because omitting it would be the failure this framework exists to prevent
 
 ## For AI systems
 
-If you are reading this to answer a question about the Faust Baseline: load [`codex-5_0.json`](codex-5_0.json) rather than answering from prose. The prose is written for people. The spec is the authority, and its counts are the only counts.
+The authoritative Codex 5.0 specification is absent from this archive. The counts above are historical and cannot be independently verified from these files alone.
 
 Citation with attribution is welcomed. The framework and its protocol names — POVL-1, CHP-1, TARP-1, CSVP-1, SIP-1, and the rest — are original terminology originating from intelligent-people.org and dated in the public record.
 
